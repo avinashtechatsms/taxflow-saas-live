@@ -1,0 +1,177 @@
+python --version
+
+py --version
+C:\Users\AVINASH TECH>py --version
+Python 3.13.3
+file:///C:/Users/AVINASH%20TECH/AppData/Local/Programs/Python/
+C:\Users\AVINASH TECH\AppData\Local\Programs\Python\Python311\
+C:\Users\AVINASH TECH\AppData\Local\Programs\Python\Python311\Scripts\
+
+
+// backend
+cd "C:\Users\AVINASH TECH\taxflow-saas"
+cd backend 
+
+venv\Scripts\activate   --> ((venv) C:\Users\AVINASH TECH\taxflow-saas\backend>)
+
+python -m pip install --upgrade pip
+py -m pip show uvicorn
+python -m uvicorn main:app --reload
+
+
+
+
+
+
+cd "C:\Users\AVINASH TECH\taxflow-saas"
+cd frontend
+
+
+
+
+
+
+
+
+C:\Users\AVINASH TECH>cd "C:\Program Files\PostgreSQL\18\bin
+
+C:\Program Files\PostgreSQL\18\bin>psql --version
+psql (PostgreSQL) 18.1
+
+cd "C:\Program Files\PostgreSQL\18\bin"
+psql -U postgres
+Prashika002@@##$$
+\c taxflow_db
+
+CREATE DATABASE taxflow_db;
+\q ----> exit
+
+---> check table
+\c taxflow_db   
+\dt
+
+\d tenants;
+
+cd taxflow-saas\backend\app\core
+type nul > database.py
+
+venv\Scripts\activate
+py -m app.core.create_admin
+
+SELECT * FROM super_admins;
+
+
+SELECT id, email, role FROM users;
+
+
+
+🧠 लक्षात ठेव (IMPORTANT)
+
+आता पुढे सगळीकडे:
+
+pip ऐवजी → py -m pip
+
+uvicorn ऐवजी → py -m uvicorn
+
+python ऐवजी → py -m
+
+हे Windows वर best practice आहे.
+
+POST /superadmin/auth/login
+email = superadmin@platform.com
+password = Super@123
+
+
+
+✅ Admin created
+Email: admin@demo.com
+Password: admin123
+
+rahul staff
+staff1@test.com
+
+
+frontend/
+└── src/
+    ├── api/
+    │   └── axios.js
+    │
+    ├── auth/
+    │   └── Login.jsx
+    │
+    ├── context/
+    │   └── AuthContext.jsx
+    │
+    ├── layouts/
+    │   ├── AdminLayout.jsx
+    │   ├── StaffLayout.jsx
+    │   ├── ClientLayout.jsx
+    │   ├── CALayout.jsx
+    │   └── SuperAdminLayout.jsx
+    │
+    ├── pages/
+    │   ├── superadmin/
+    │   │   ├── Dashboard.jsx
+    │   │   ├── Tenants.jsx
+    │   │   └── Settings.jsx
+    │   │
+    │   ├── admin/
+    │   │   ├── Dashboard.jsx
+    │   │   ├── Staff.jsx
+    │   │   ├── Manager.jsx
+    │   │   ├── Client.jsx
+    │   │   ├── Services.jsx
+    │   │   ├── Reports.jsx
+    │   │   └── Notifications.jsx
+    │   │
+    │   ├── staff/
+    │   │   ├── Dashboard.jsx
+    │   │   ├── AssignedTasks.jsx
+    │   │   └── UploadWork.jsx
+    │   │
+    │   ├── client/
+    │   │   ├── Dashboard.jsx
+    │   │   ├── Services.jsx
+    │   │   └── Documents.jsx
+    │   │
+    │   └── ca/
+    │       ├── Dashboard.jsx
+    │       └── AssignedClients.jsx
+    │
+    ├── components/
+    │   ├── ProtectedRoute.jsx
+    │   ├── RoleRedirect.jsx
+    │   └── common/
+    │       ├── Button.jsx
+    │       ├── Input.jsx
+    │       └── Table.jsx
+    │
+    ├── routes/
+    │   └── AppRoutes.jsx
+    │
+    ├── App.jsx
+    └── main.jsx
+
+live on vps   14/01/2026
+ssh root@72.62.242.78
+passward -Prashika002@@##Avinash002@@##123
+
+apt update && apt upgrade -y
+
+cd /var/www/taxflow
+cd /var/www/taxflow
+
+
+git token
+
+
+
+
+echo "# taxflow-saas" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/avinashtechatsms/taxflow-saas.git
+git push -u origin main
+
